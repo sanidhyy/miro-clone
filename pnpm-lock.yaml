@@ -18,8 +18,8 @@ importers:
         specifier: ^3.25.1
         version: 3.25.1(@types/json-schema@7.0.15)
       '@liveblocks/react':
-        specifier: ^3.25.1
-        version: 3.25.1(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)
+        specifier: ^3.25.4
+        version: 3.25.4(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)
       '@radix-ui/react-alert-dialog':
         specifier: ^1.2.1
         version: 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -574,16 +574,24 @@ packages:
   '@liveblocks/client@3.25.1':
     resolution: {integrity: sha512-cKErEH9CxmrrAUt0Qjr478PMQcDGb2eHEx+k1AeR383gAT65ej22VU2cNYOKxV/+n9H3XEgVhxEr8nRxutoNMw==}
 
+  '@liveblocks/client@3.25.4':
+    resolution: {integrity: sha512-CZgkE5mXCZHqoGpibwfai37ve2AK6/kMOAt14WpGTUr9g9Xuc3WfQ1vua1MvTvhGRDg8KdF2Lib3zUa3lCyUXw==}
+
   '@liveblocks/core@3.25.1':
     resolution: {integrity: sha512-FUGTAGAgUx2sWlOubNxJdxDFBC9BoIqVT2tEj7v1YbSbIINe0h89NRITjUeLOo5NdpMxV1fWas9Di2Cs1z1nqw==}
+    peerDependencies:
+      '@types/json-schema': ^7
+
+  '@liveblocks/core@3.25.4':
+    resolution: {integrity: sha512-J/I27eFeKqdp6r6tqzBNd09YA23boAolHF1tyfn1xK8RfHuct1cE04GMWynbWF/oy8YvxLBAFQHVpSOsDw/V3Q==}
     peerDependencies:
       '@types/json-schema': ^7
 
   '@liveblocks/node@3.25.1':
     resolution: {integrity: sha512-zWwa6fMjXDZtPoxLAkNKJGgbh5JWhlEfizh53Mf5O2ynLc+whoVU/IRaTAD3lIxdM+e++QfV+JfpbVjrDg+nCA==}
 
-  '@liveblocks/react@3.25.1':
-    resolution: {integrity: sha512-WcCOU3LvC7ZKJTk06nBbeNGZAAuHNW6iarMr74AXOS6Kk1gQKlXc/BNVaWdGXOrzEUn3iDtaOjYoL3xtV1QB9g==}
+  '@liveblocks/react@3.25.4':
+    resolution: {integrity: sha512-TZhdtHPo/r8edYmca6j77oUwIsMYeY8lPym4uF6HYqiBpZCJG6ndOmDJl25qMI1RVOheovfb7KayVncHnwd4YA==}
     peerDependencies:
       '@types/react': ^18 || ^19
       '@types/react-dom': ^18 || ^19
@@ -3115,7 +3123,17 @@ snapshots:
     transitivePeerDependencies:
       - '@types/json-schema'
 
+  '@liveblocks/client@3.25.4(@types/json-schema@7.0.15)':
+    dependencies:
+      '@liveblocks/core': 3.25.4(@types/json-schema@7.0.15)
+    transitivePeerDependencies:
+      - '@types/json-schema'
+
   '@liveblocks/core@3.25.1(@types/json-schema@7.0.15)':
+    dependencies:
+      '@types/json-schema': 7.0.15
+
+  '@liveblocks/core@3.25.4(@types/json-schema@7.0.15)':
     dependencies:
       '@types/json-schema': 7.0.15
 
@@ -3130,10 +3148,10 @@ snapshots:
       - '@types/json-schema'
       - encoding
 
-  '@liveblocks/react@3.25.1(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)':
+  '@liveblocks/react@3.25.4(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)':
     dependencies:
-      '@liveblocks/client': 3.25.1(@types/json-schema@7.0.15)
-      '@liveblocks/core': 3.25.1(@types/json-schema@7.0.15)
+      '@liveblocks/client': 3.25.4(@types/json-schema@7.0.15)
+      '@liveblocks/core': 3.25.4(@types/json-schema@7.0.15)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.0
